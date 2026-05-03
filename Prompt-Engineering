@@ -1,0 +1,8 @@
+**Prompt Engineering**
+
+To build a quality piece of software and a quality UX, the prompt engineer must create a pattern for iterative communication among the user, the application, and the LLM.
+
+The science and art of prompt engineering is to make sure that this communication is structured in a way that best translates among very different domains, the user’s problem space, and the document space of LLMs.
+
+To know better prompt engineering and get better results, one should understand how LLMs work.
+
